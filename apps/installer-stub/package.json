@@ -30,7 +30,7 @@
     "verify:latest-yml": "bash scripts/verify-latest-yml.sh"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.4.13",
+    "@biomejs/biome": "2.4.15",
     "@types/node": "22.10.0",
     "electron": "42.0.1",
     "electron-builder": "25.1.8",
